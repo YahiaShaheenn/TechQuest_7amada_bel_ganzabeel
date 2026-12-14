@@ -3,7 +3,7 @@
 **Third Place — TechQuest Competition 2026**  
 Team 20 · 7mada belganzabeel
 
-[Live project website / presentation](https://presentation2-mauve.vercel.app/) · [Arduino firmware](TechQuest_SafeLock_Team20/) · [Technical report](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Project media](#project-media) · [Contributors](#contributors)
+[Interactive website](https://tech-quest-beryl.vercel.app/) · [Technical presentation](https://presentation2-mauve.vercel.app/) · [Arduino firmware](TechQuest_SafeLock_Team20/) · [Technical report](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Project media](#project-media) · [Contributors](#contributors)
 
 An ESP32-based safe lock that combines local access control, physical tamper detection, electrical fault supervision, persistent security state, and remote monitoring. The project was developed during a four-hour embedded systems competition and extended with a dual-core firmware architecture, controlled wireless firmware updates, and an interactive web demonstration.
 
@@ -221,7 +221,7 @@ The demonstration design covers virtual PIN entry, ambient-light adjustment, loc
 
 The website was designed as a mobile-first interactive experience, with the safe, latch, status indicators, and engineering information represented through browser-rendered graphics. The simulator is distinct from the official MQTT competition portal.
 
-[Open the project's hosted website / presentation](https://presentation2-mauve.vercel.app/). The separate simulator source is not included in this repository.
+[Launch the interactive website](https://tech-quest-beryl.vercel.app/). The separate simulator source is not included in this repository.
 
 ## Technical presentation
 
