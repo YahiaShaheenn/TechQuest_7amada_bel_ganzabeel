@@ -3,13 +3,13 @@
 **Third Place — TechQuest Competition 2026**  
 Team 20 · 7mada belganzabeel
 
-[Arduino firmware](TechQuest_SafeLock_Team20/) · [Interactive website](#interactive-website) · [Technical presentation](#technical-presentation) · [Hardware](#hardware) · [Contributors](#contributors)
-
-<!-- Once deployed, add direct simulator and presentation links here. -->
+[Live project website / presentation](https://presentation2-mauve.vercel.app/) · [Arduino firmware](TechQuest_SafeLock_Team20/) · [Technical report](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Project media](#project-media) · [Contributors](#contributors)
 
 An ESP32-based safe lock that combines local access control, physical tamper detection, electrical fault supervision, persistent security state, and remote monitoring. The project was developed during a four-hour embedded systems competition and extended with a dual-core firmware architecture, controlled wireless firmware updates, and an interactive web demonstration.
 
 The system is designed to keep local access control independent of network availability and to recover saved security information after a controller restart. It is an engineering prototype, not a certified commercial safe.
+
+![Physical smart-safe prototype and connected hardware](Media/2_Safe_Demo_and_Actuation_Image.jpeg)
 
 ## Project overview
 
@@ -221,9 +221,7 @@ The demonstration design covers virtual PIN entry, ambient-light adjustment, loc
 
 The website was designed as a mobile-first interactive experience, with the safe, latch, status indicators, and engineering information represented through browser-rendered graphics. The simulator is distinct from the official MQTT competition portal.
 
-The final simulator source and hosted URL are not yet included in this repository. The companion design specification is `SAFE_LOCK_SIMULATOR_SPEC.md`.
-
-<!-- Add the verified simulator URL: [Launch the interactive simulator](URL) -->
+[Open the project's hosted website / presentation](https://presentation2-mauve.vercel.app/). The separate simulator source is not included in this repository.
 
 ## Technical presentation
 
@@ -231,9 +229,26 @@ The project was defended through an animated engineering presentation built arou
 
 The visual direction uses technical vector drawings, schematic-style annotations, animated data paths, and morphing transitions. The interactive website was used alongside the presentation to communicate the system's behavior. The team received positive feedback on both the software implementation and the presentation.
 
-The final presentation and its hosted URL are not yet included in this repository. Companion materials include an engineering storyboard and an HTML visual prototype.
+- [View the hosted presentation](https://presentation2-mauve.vercel.app/)
+- [Final HTML presentation source](Presentation/techquest_2026_presentation_final.html) — download and open in a browser.
 
-<!-- Add the verified deck URL: [View the technical presentation](URL) -->
+## Project media
+
+The following photographs document the competition prototype, its breadboard assembly, alarm display, and actuator demonstration.
+
+| Alarm and lockout display | Actuator demonstration |
+| --- | --- |
+| ![OLED tamper alarm and lockout countdown](Media/1_Safe_Demo_and_Actuation_Image.jpeg) | ![Physical servo actuation demonstration](Media/4_Safe_Demo_and_Actuation_Image.jpeg) |
+
+| Prototype assembly | Additional alarm-state photograph |
+| --- | --- |
+| ![Breadboard prototype and peripherals](Media/2_Safe_Demo_and_Actuation_Image.jpeg) | ![OLED alarm countdown and circuit](Media/3_Safe_Demo_and_Actuation_Image.jpeg) |
+
+### MQTT telemetry
+
+![Official competition portal showing Team 20 MQTT telemetry](Media/Online_MQTT_Telemetry_Screenshot.jpg)
+
+The screenshot documents the competition portal's telemetry display. [Browse original media files](Media/).
 
 ## Source code organization
 
@@ -250,6 +265,9 @@ TechQuest_SafeLock_Team20/
 ├── oled_ui.cpp / oled_ui.h
 ├── surprise.cpp / surprise.h
 └── iot_ota.cpp / iot_ota.h
+Media/                       # Four prototype photos and MQTT screenshot
+Presentation/                # Final HTML deck
+Technical Reports/           # Combined report and 14 individual reports
 ```
 
 | Module | Responsibility | Main entry points |
@@ -332,17 +350,28 @@ Other limitations include a prototype-grade actuator without independent latch-p
 
 ## Documentation and project materials
 
-| Material | Description |
-| --- | --- |
-| `1_Firmware_Code_Archive.zip` | Final submitted firmware archive |
-| `Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report(2).pdf` | Engineering report, schematics, design rationale, and test plans; based on an earlier firmware revision |
-| `TechQuest_Firmware_Code_Index.pdf` | Function and source-location reference for the jury defense |
-| `SAFE_LOCK_SIMULATOR_SPEC.md` | Web simulator design and behavior specification |
-| `TechQuest_2026_Master_Presentation_Handoff.md` | Presentation narrative and technical visual brief |
-| `techquest_2026_animated_presentation(4)(1).html` | HTML presentation visual prototype |
-| `TechQuest_2026_10Min_Presentation_Guide.pdf` | Official competition jury guide |
+[Complete technical report (PDF)](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Browse all reports](Technical%20Reports/) · [Final presentation HTML](Presentation/techquest_2026_presentation_final.html) · [Media](Media/)
 
-The final firmware archive is the reference for implementation details and configuration values. Earlier documentation and visual prototypes may contain superseded parameters. These are companion project materials; they are not currently included in this repository. The source code is available in the sketch directory linked above.
+The submitted documentation is also available as 14 individual PDF reports and worksheets.
+
+| No. | Report |
+| --- | --- |
+| 01 | [System architecture](Technical%20Reports/01_system_architecture.pdf) |
+| 02 | [GPIO assignment and wiring](Technical%20Reports/02_gpio_assignment_and_wiring.pdf) |
+| 03 | [Analog circuit and hysteresis](Technical%20Reports/03_analog_circuit_and_hysteresis.pdf) |
+| 04 | [State machine and authentication](Technical%20Reports/04_state_machine_and_authentication.pdf) |
+| 05 | [Pushbutton debouncing](Technical%20Reports/05_pushbutton_debouncing.pdf) |
+| 06 | [Fault supervision and recovery](Technical%20Reports/06_fault_supervision_and_recovery.pdf) |
+| 07 | [Actuators and local interface](Technical%20Reports/07_actuators_and_local_interface.pdf) |
+| 08 | [Persistent security and task architecture](Technical%20Reports/08_persistent_security_and_task_architecture.pdf) |
+| 09 | [Network telemetry and reconnection](Technical%20Reports/09_network_telemetry_and_reconnection.pdf) |
+| 10 | [OTA, diagnostics and limitations](Technical%20Reports/10_ota_diagnostics_and_limitations.pdf) |
+| 11 | [Component selection](Technical%20Reports/11_component_selection.pdf) |
+| 12 | [Bench verification worksheet](Technical%20Reports/12_bench_verification_worksheet.pdf) |
+| 13 | [Integration verification worksheet](Technical%20Reports/13_integration_verification_worksheet.pdf) |
+| 14 | [Build and delivery checklist](Technical%20Reports/14_build_and_delivery_checklist.pdf) |
+
+The firmware source is the reference for the implemented behavior and current configuration. The reports document design rationale, wiring, verification plans and delivery materials; worksheets should not be interpreted as proof that every test was completed.
 
 ## Contributors
 
@@ -353,6 +382,8 @@ Team 20 — 7mada belganzabeel
 - Mohamed Hazem Tawfik
 
 The project was developed collaboratively across embedded firmware, hardware integration, IoT communication, the interactive website, technical documentation, and the jury presentation.
+
+[Repository contributors](https://github.com/YahiaShaheenn/TechQuest_7amada_bel_ganzabeel/graphs/contributors)
 
 ## Competition result
 
