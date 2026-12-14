@@ -3,7 +3,7 @@
 **Third Place — TechQuest Competition 2026**  
 Team 20 · 7mada belganzabeel
 
-[Interactive website](https://tech-quest-beryl.vercel.app/) · [Technical presentation](https://presentation2-mauve.vercel.app/) · [Arduino firmware](TechQuest_SafeLock_Team20/) · [Technical report](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Project media](#project-media) · [Contributors](#contributors)
+[Interactive website](https://tech-quest-beryl.vercel.app/) · [Open presentation](https://rawcdn.githack.com/YahiaShaheenn/TechQuest_7amada_bel_ganzabeel/49ddf2230c61c20e22fe2dd2fe521d130633fc2a/Presentation/techquest_2026_presentation_final.html) · [Arduino firmware](TechQuest_SafeLock_Team20/) · [Technical report](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Project media](#project-media) · [Contributors](#contributors)
 
 An ESP32-based safe lock that combines local access control, physical tamper detection, electrical fault supervision, persistent security state, and remote monitoring. The project was developed during a four-hour embedded systems competition and extended with a dual-core firmware architecture, controlled wireless firmware updates, and an interactive web demonstration.
 
@@ -229,7 +229,7 @@ The project was defended through an animated engineering presentation built arou
 
 The visual direction uses technical vector drawings, schematic-style annotations, animated data paths, and morphing transitions. The interactive website was used alongside the presentation to communicate the system's behavior. The team received positive feedback on both the software implementation and the presentation.
 
-- [View the hosted presentation](https://presentation2-mauve.vercel.app/)
+- [Open the interactive HTML presentation](https://rawcdn.githack.com/YahiaShaheenn/TechQuest_7amada_bel_ganzabeel/49ddf2230c61c20e22fe2dd2fe521d130633fc2a/Presentation/techquest_2026_presentation_final.html) — browser-rendered copy of the repository HTML, served through raw.githack.
 - [Final HTML presentation source](Presentation/techquest_2026_presentation_final.html) — download and open in a browser.
 
 ## Project media
@@ -350,7 +350,7 @@ Other limitations include a prototype-grade actuator without independent latch-p
 
 ## Documentation and project materials
 
-[Complete technical report (PDF)](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Browse all reports](Technical%20Reports/) · [Final presentation HTML](Presentation/techquest_2026_presentation_final.html) · [Media](Media/)
+[Complete technical report (PDF)](Technical%20Reports/Smart_IoT_Multi_Factor_Safe_Lock_Technical_Report.pdf) · [Browse all reports](Technical%20Reports/) · [Open presentation](https://rawcdn.githack.com/YahiaShaheenn/TechQuest_7amada_bel_ganzabeel/49ddf2230c61c20e22fe2dd2fe521d130633fc2a/Presentation/techquest_2026_presentation_final.html) · [Presentation HTML source](Presentation/techquest_2026_presentation_final.html) · [Media](Media/)
 
 The submitted documentation is also available as 14 individual PDF reports and worksheets.
 
