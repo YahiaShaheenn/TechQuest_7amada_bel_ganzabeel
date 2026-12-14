@@ -377,9 +377,9 @@ The firmware source is the reference for the implemented behavior and current co
 
 Team 20 — 7mada belganzabeel
 
-- Omar Mohamed El-Gabalawy
+- [Omar Mohamed El-Gabalawy](https://github.com/omargabalawy5-ai)
 - [Yahia Ahmed Shaheen](https://github.com/YahiaShaheenn)
-- Mohamed Hazem Tawfik
+- [Mohamed Hazem Tawfik](https://github.com/The-Mastermind-of-this-gen)
 
 The project was developed collaboratively across embedded firmware, hardware integration, IoT communication, the interactive website, technical documentation, and the jury presentation.
 
